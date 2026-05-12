@@ -41,5 +41,24 @@ public class Main {
     }
 
     private static void cadastrar() {
+        String menu = showInputDialog(null, """
+                Qual o tipo do animal?
+                [1] - Cachorro 
+                [2] - Gato
+                [3] - Pássaro
+                """);
+        int opc;
+        opc = Integer.parseInt(menu);
+        while (opc!=1 && opc!=2 && opc!=3){
+            menu = showInputDialog(null, """
+                Digite uma opção válida!
+                Qual o tipo do animal?
+                [1] - Cachorro 
+                [2] - Gato
+                [3] - Pássaro
+                """);
+            opc = Integer.parseInt(menu);
+        }
+
     }
 }
